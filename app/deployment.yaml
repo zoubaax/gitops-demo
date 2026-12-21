@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: demo-web
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: demo-web
@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: web
-        image: nginx:1.25
+        image: nginx:1.27
         ports:
         - containerPort: 80
